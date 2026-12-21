@@ -176,7 +176,7 @@
       '</div><div class="case__figs">' + figs(d.images, d.images.length > 2) + '</div></div>');
   }
   entrySheet('business', 'Small businesses', 'Business', P.business, 'Business · Since 2021');
-  entrySheet('markets', 'Markets', 'Markets', P.markets, 'Markets · Since 2021');
+  if (P.markets) entrySheet('markets', 'Markets', 'Markets', P.markets, 'Markets · Since 2021');
 
   /* skills */
   add('skills', 'Skills & tools', 'Skills',
