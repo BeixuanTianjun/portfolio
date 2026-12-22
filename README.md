@@ -41,6 +41,14 @@ picture on that page. The details of the two posters (`poa-*`, `his-*`) and
 the five `eda-*` slides were cut from the posters and from
 `EDA_Final_Project.pdf`, so a reader sees them without opening a file.
 
+## Industrial-engineering view (focus.js)
+
+`js/focus.js` runs between `profile.js` and `sheets.js`. While `HIDE_FINANCE` is `true`
+it hides the Markets page, the certifications, the trading community and the
+finance wording, so the site reads as operations first (13 pages). `profile.js`
+is untouched and stays the full record. Set `HIDE_FINANCE` to `false` (then
+regenerate the PDF) to show everything again.
+
 ## Downloads
 
 The contact page has two download buttons:
